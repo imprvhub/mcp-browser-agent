@@ -2,7 +2,7 @@
   "manifest_version": "0.2",
   "name": "mcp-browser-agent",
   "display_name": "Browser Agent MCP",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "Let Claude drive a real browser with Playwright and make HTTP API requests.",
   "long_description": "A Model Context Protocol server for browser automation. Navigate, click, fill and select form fields, hover, run JavaScript in the page, take screenshots, and make GET/POST/PUT/PATCH/DELETE API requests. Uses your installed Google Chrome by default and falls back to Playwright's Chromium when Chrome is absent (install it once with `npx playwright install chromium`). Local file: URLs are refused unless explicitly enabled, since pages the agent visits can carry instructions aimed at the model.",
   "author": {
